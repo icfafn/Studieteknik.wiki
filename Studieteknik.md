@@ -1,6 +1,6 @@
 # Studieteknik wiki!
 
-### [Målpinde](https://github.com/lahi1998/Studieteknik/wiki/M%C3%A5lpinde)
+### [Målpinde](https://github.com/icfafn/Studieteknik/wiki/M%C3%A5lpinde)
 
 ### Mark Down [Tutorial](https://www.Markdowntutorial.com)
 
