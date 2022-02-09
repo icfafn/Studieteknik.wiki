@@ -4,4 +4,4 @@ Welcome to the Studieteknik wiki!
 
 [Målepinde](https://github.com/icfafn/Studieteknik/wiki/M%C3%A5lpinde)
 
-[V-Modellen](https://github.com/icfafn/Studieteknik/wiki/V-modellen)
+[Vandfald / V-Modellen](https://github.com/icfafn/Studieteknik/wiki/V-modellen)
