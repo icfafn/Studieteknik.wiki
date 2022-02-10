@@ -4,4 +4,4 @@ Dette er Use Case for Grundlæggende Programmering opgave
 
 Herunder er der et Wireframe for samme opgave
 
-![](![Wireframe](https://user-images.githubusercontent.com/95622845/153372657-4ef022b6-c1b4-4283-ab26-249eb1b378fc.png))
+![](https://user-images.githubusercontent.com/95622845/153372657-4ef022b6-c1b4-4283-ab26-249eb1b378fc.png)
