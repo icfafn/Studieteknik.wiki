@@ -5,3 +5,5 @@ Welcome to the Studieteknik wiki!
 [Målepinde](https://github.com/icfafn/Studieteknik/wiki/M%C3%A5lpinde)
 
 [Vandfald / V-Modellen](https://github.com/icfafn/Studieteknik/wiki/Vandfald---V-modellen)
+
+[Use Case](https://github.com/icfafn/Studieteknik/wiki/Use-Case)
