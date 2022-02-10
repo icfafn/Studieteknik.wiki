@@ -6,4 +6,4 @@ Welcome to the Studieteknik wiki!
 
 [Vandfald / V-Modellen](https://github.com/icfafn/Studieteknik/wiki/Vandfald---V-modellen)
 
-[Use Case](https://github.com/icfafn/Studieteknik/wiki/Use-Case---Wireframe)
+[Use Case / Wireframe](https://github.com/icfafn/Studieteknik/wiki/Use-Case---Wireframe)
